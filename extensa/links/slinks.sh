@@ -126,7 +126,7 @@ _2bin "$dopt/aspt/adb.exe"
 #_2bin "$dopt/nodejs/node.exe"
 #_2bin "$dopt/nodejs/npm"
 #_2bin "$dopt/nodejs/npx"
-
+_2bin "$maintenancedir/backlog/runa.sh"
 }
 
 function _clear(){
