@@ -22,7 +22,8 @@ export 'CLAUDE_CODE_MAX_CONTEXT_TOKENS=1e6'
 set -- "$@" --allow-dangerously-skip-permissions
 set -- "$@" --permission-mode default
 while [ $n -gt 0 ];do set -- "$@" "$1";shift;n=$((n-1));done
-"$(cygpath -u 'd:\opt\claude\claude')" "$@";}
+set -- "$(cygpath -u 'd:\opt\claude\claude')" "$@"
+case $TERM_PROGRAM in tmux)winpty "$@";return;esac;"$@";}
 
 _setarg(){
 d1="$(_se claude10)"                # authorisation
