@@ -11,7 +11,7 @@ if _setarg "${1-}";then if [ $(($1&0x10)) -gt 0 ];then
 export "https_proxy=http://127.0.0.1:8888"
 export "NODE_TLS_REJECT_UNAUTHORIZED=0";fi
 shift;n=$((n-1));fi
-export "CLAUDE_CONFIG_DIR=$HOME/.claude"
+export "CLAUDE_CONFIG_DIR=$(cygpath -w "$HOME/.claude")"
 export 'DISABLE_AUTOUPDATER=1'
 export 'DISABLE_TELEMETRY=1'
 export 'DISABLE_INSTALLATION_CHECKS=1'
@@ -19,6 +19,7 @@ export "ANTHROPIC_AUTH_TOKEN=$d1"
 export "ANTHROPIC_BASE_URL=$d2"
 export "ANTHROPIC_MODEL=$d3"
 export 'CLAUDE_CODE_MAX_CONTEXT_TOKENS=1e6'
+export 'CLAUDE_CODE_GIT_BASH_PATH=d:\opt\msys2\usr\bin\bash.exe'
 set -- "$@" --allow-dangerously-skip-permissions
 set -- "$@" --permission-mode default
 while [ $n -gt 0 ];do set -- "$@" "$1";shift;n=$((n-1));done

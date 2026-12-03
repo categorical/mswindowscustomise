@@ -1,5 +1,5 @@
 #!/bin/bash
-executable=/cygdrive/d/opt/python3/python.exe
+executable="$(cygpath -u 'd:\opt\python3\python.exe')"
 case $0 in *py2)
 executable=/cygdrive/d/opt/python2/python.exe
 esac
