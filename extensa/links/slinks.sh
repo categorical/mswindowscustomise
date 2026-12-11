@@ -39,7 +39,8 @@ _2bin "$dopt/protoc/bin/protoc.exe"
 _2bin "$dopt/virtualbox/virtualbox.exe"
 _2bin "$dopt/virtualbox/vboxmanage.exe"
 _2bin "$dopt/bina/psexec.sh"
-_2bin "$dopt/dotn6/dotnet.exe"
+#_2bin "$dopt/dotn6/dotnet.exe"
+_2bin "$dopt/dotn8/dotnet.exe"
 _2bin "$dopt/x64dbg/release/x64/x64dbg.exe"
 _2bin "$dopt/appnetworkcounter/appnetworkcounter.exe"
 
@@ -77,7 +78,7 @@ _2bin "$maintenancedir/patches/msvc.sh" "$bindir/msvc"
 #_2bin 'C:\Program Files (x86)\Microsoft Office\Office14\excel.exe'
 _2bin 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\msbuild.exe'
 _2bin 'C:\Program Files (x86)\MSBuild\14.0\Bin\msbuild.exe' "$bindir/msbuild14"
-#_2bin 'C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\MSBuild\Current\Bin\MSBuild.exe'
+_2bin 'c:\program files (x86)\microsoft visual studio\2019\buildtools\msbuild\current\bin\msbuild.exe'
 _2bin 'c:\program files (x86)\microsoft visual studio\2019\enterprise\msbuild\current\bin\msbuild.exe'
 
 #_2bin 'c:\program files (x86)\windows kits\10\debuggers\x64\gflags.exe'
@@ -121,7 +122,7 @@ _2bin "$maintenancedir/backlog/etrn.sh" "$bindir/etrn"
 _2bin "$maintenancedir/backlog/setdbg.sh"
 _2bin "$dopt/sdelete/sdelete.sh"
 _2bin "$dopt/jdgui/jdgui.sh"
-_2bin "$dopt/nu/nuget.exe"
+_2bin "$dopt/ntnu/nuget.exe"
 _2bin "$dopt/aspt/adb.exe"
 #_2bin "$dopt/nodejs/node.exe"
 #_2bin "$dopt/nodejs/npm"
